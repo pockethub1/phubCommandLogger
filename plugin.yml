@@ -1,0 +1,19 @@
+name: phubCommandLogger
+version: 1.0.0
+main: PocketHub\phubCommandLogger\logger
+api: 5.0.0
+author: PocketHub
+description: Логирование комманд
+site: t.me/pmmphub
+commands:
+  console:
+    description: Включить/Выключить логирование
+    usage: "/console <on|off>"
+    permission: phubCommandLogger.admin
+permissions:
+  phubCommandLogger.admin:
+    description: Право на консоль в игре
+    default: op
+  phubCommandLogger.view:
+    description: Право на просмотр логов
+    default: op

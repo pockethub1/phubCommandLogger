@@ -1,0 +1,12 @@
+# Доступные плейсхолдеры:
+# {time} - Во сколько
+# {player} - Кто отправил комманду
+# {command} - Сама комманда
+# {world} - Имя мира
+log-format: "§f§l[§r§7{time}§f§l]§r §c§l{player}§r использовал(а): /§a§l{command}§r"
+
+# Дата/время формат
+date-format: "Y-m-d H:i:s"
+
+# Показывать ли комманды консоли?
+log-console-commands: false
